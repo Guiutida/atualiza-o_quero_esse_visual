@@ -12,6 +12,7 @@ import {
   FileCode2,
   Gauge,
   Gitlab,
+  Github,
   Globe,
   Layers,
   LayoutTemplate,
@@ -202,7 +203,7 @@ export const technologies = [
   { name: "PostgreSQL", icon: Database },
   { name: "SQLite", icon: Database },
   { name: "Git", icon: Gitlab },
-  { name: "GitHub", icon: Gitlab },
+  { name: "GitHub", icon: Github },
   { name: "Docker", icon: Container },
 ] as const;
 
