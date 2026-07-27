@@ -149,7 +149,28 @@
   --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.551 0.027 264.364);
+  --surface: oklch(0.18 0.015 260);
+  --brand: oklch(0.6 0.2 262.9);
+  --brand-foreground: oklch(0.99 0 0);
+  --brand-soft: oklch(0.26 0.05 262.9);
+  --shadow-soft-value: 0 1px 2px oklch(0 0 0 / 0.3);
+  --shadow-lift-value: 0 18px 40px oklch(0 0 0 / 0.45);
+  --shadow-glow-value: 0 10px 30px oklch(0.6 0.2 262.9 / 0.3);
 }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+@utility grid-backdrop {
+  background-image:
+    linear-gradient(to right, var(--color-border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-border) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 20%, transparent 75%);
+}
+
 
 @layer base {
   * {
