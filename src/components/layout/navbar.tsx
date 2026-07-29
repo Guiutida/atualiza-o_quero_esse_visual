@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
+import logo from "@/assets/tecmash-logo.png.asset.json";
 import { ActionLink } from "@/components/ui-kit/action-button";
 import { site, whatsappLink } from "@/config/site";
 import { cn } from "@/lib/utils";
@@ -38,9 +39,13 @@ export function Navbar() {
     >
       <div className="mx-auto grid w-full max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4 sm:px-8">
         <a href="#top" className="flex min-w-0 items-center gap-2.5">
-          <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-foreground text-sm font-bold text-background">
-            {site.name.charAt(0)}
-          </span>
+          <img
+            src={logo.url}
+            alt={`Logo ${site.name}`}
+            width={36}
+            height={36}
+            className="size-9 shrink-0 object-contain"
+          />
           <span className="truncate text-base font-semibold tracking-tight">{site.name}</span>
         </a>
 

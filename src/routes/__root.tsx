@@ -77,13 +77,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "JG Studio — Criação de Sites Profissionais" },
+      { title: "TecMash — Criação de Sites Profissionais" },
       {
         name: "description",
         content:
           "Sites rápidos, modernos e otimizados para converter visitantes em clientes.",
       },
-      { property: "og:site_name", content: "JG Studio" },
+      { property: "og:site_name", content: "TecMash" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
