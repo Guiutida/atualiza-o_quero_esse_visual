@@ -159,60 +159,106 @@ export const processSteps = [
 
 export const projects = [
   {
+    slug: "agromundi",
     image: agromundi,
     category: "Sistema Web",
     name: "Agromundi",
     description:
       "Sistema de gestão para o agronegócio com painel de indicadores em tempo real, controle de estoque, gestão de fazendas e integração com fornecedores.",
+    benefit: "Operação centralizada e decisões baseadas em dados",
     tech: ["React", "Node.js", "PostgreSQL"],
     url: "",
+    challenge:
+      "A operação era controlada por planilhas separadas, sem visão consolidada de estoque, fazendas e fornecedores.",
+    solution:
+      "Desenvolvemos um sistema web com painel de indicadores em tempo real, módulos de estoque e fazendas e integração com fornecedores.",
+    result:
+      "A empresa passou a acompanhar a operação em um só lugar, com mais rastreabilidade e agilidade nas decisões.",
   },
   {
+    slug: "conecta",
     image: conecta,
     category: "Plataforma",
     name: "Conecta",
     description:
       "Plataforma de gestão rural com cadastros, relatórios e acompanhamento de operações no campo.",
+    benefit: "Acompanhamento das operações do campo em tempo real",
     tech: ["React", "TypeScript", "PostgreSQL"],
     url: "https://www.ruralgestor.com/",
+    challenge:
+      "Os registros das atividades no campo chegavam atrasados e dispersos, dificultando o controle da produção.",
+    solution:
+      "Criamos uma plataforma com cadastros organizados, relatórios e acompanhamento contínuo das operações.",
+    result:
+      "Registro das atividades ficou padronizado e a equipe passou a ter relatórios claros para acompanhar a produção.",
   },
   {
+    slug: "sinconvinha",
     image: sinconvinha,
     category: "Site",
     name: "Sinconvinha",
     description:
       "Projeto em breve — detalhes e prévia serão adicionados nesta vitrine.",
+    benefit: "Presença digital mais profissional",
     tech: ["React", "Tailwind"],
     url: "",
+    challenge: "A marca precisava de uma presença digital própria e profissional.",
+    solution: "Estamos desenvolvendo um site institucional moderno, rápido e responsivo.",
+    result: "Detalhes e prévia completa serão publicados em breve nesta vitrine.",
   },
   {
+    slug: "pet-e-top",
     image: petetop,
     category: "Landing Page",
     name: "Pet é Top",
     description:
       "Landing page / vitrine virtual com destaque para produtos e serviços e contato direto pelo WhatsApp.",
+    benefit: "Caminho mais simples para receber contatos",
     tech: ["React", "Tailwind", "WhatsApp"],
     url: "",
+    challenge:
+      "Os produtos e serviços eram divulgados apenas nas redes sociais, sem um canal próprio de contato.",
+    solution:
+      "Criamos uma vitrine virtual responsiva com destaque para produtos e serviços e botão direto para o WhatsApp.",
+    result:
+      "A loja passou a ter presença digital profissional e um caminho direto para o cliente pedir orçamento.",
   },
   {
+    slug: "vitta-odonto",
     image: autoWhats1,
     category: "Automação",
     name: "Vitta Odonto",
     description:
       "Atendimento automatizado no WhatsApp com IA: responde dúvidas, qualifica pacientes e agenda consultas 24/7.",
+    benefit: "Processo de atendimento mais rápido, 24 horas por dia",
     tech: ["IA", "WhatsApp API", "n8n"],
     url: "",
+    challenge:
+      "A recepção não conseguia responder todas as mensagens do WhatsApp, principalmente fora do horário comercial.",
+    solution:
+      "Implantamos um agente de IA no WhatsApp que responde dúvidas frequentes, qualifica pacientes e encaminha o agendamento.",
+    result:
+      "Atendimento disponível 24/7 e equipe liberada para focar nos pacientes na clínica.",
   },
   {
+    slug: "nova-imoveis",
     image: autoWhats2,
     category: "Automação",
     name: "Nova Imóveis",
     description:
       "Agente de IA no WhatsApp que capta leads, envia imóveis compatíveis e registra tudo no CRM automaticamente.",
+    benefit: "Captação de leads organizada e automatizada",
     tech: ["IA", "WhatsApp API", "CRM"],
     url: "",
+    challenge:
+      "Os leads chegavam por vários canais e se perdiam antes de serem registrados pelos corretores.",
+    solution:
+      "Criamos um agente de IA que capta o lead no WhatsApp, entende o perfil de busca, envia imóveis compatíveis e registra tudo no CRM.",
+    result:
+      "Nenhum contato se perde e os corretores recebem leads já qualificados dentro do CRM.",
   },
 ] as const;
+
 
 export const technologies = [
   { name: "HTML", icon: FileCode2 },
