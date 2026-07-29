@@ -1,23 +1,14 @@
-/** Hero: primeira seção com título, CTAs, mockup e indicadores. */
+/** Hero: primeira seção com título, CTAs e indicadores. */
 import { ArrowRight, Check } from "lucide-react";
-import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
-import { useRef } from "react";
+import { motion } from "motion/react";
 
-import heroMockup from "@/assets/hero-mockup.jpg";
 import { ActionLink } from "@/components/ui-kit/action-button";
 import { site, whatsappLink } from "@/config/site";
 import { heroBadges } from "@/data/content";
 
 export function Hero() {
-  const ref = useRef<HTMLDivElement>(null);
-  const reduce = useReducedMotion();
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
-  // Parallax leve no mockup
-  const y = useTransform(scrollYProgress, [0, 1], [0, reduce ? 0 : 70]);
-  const scale = useTransform(scrollYProgress, [0, 1], [1, reduce ? 1 : 0.96]);
-
   return (
-    <div id="top" ref={ref} className="relative overflow-hidden pt-32 pb-16 sm:pt-40 sm:pb-24">
+    <div id="top" className="relative overflow-hidden pt-32 pb-20 sm:pt-40 sm:pb-28">
       <div className="grid-backdrop pointer-events-none absolute inset-0 opacity-70" aria-hidden />
       <div className="relative mx-auto w-full max-w-6xl px-5 sm:px-8">
         <div className="mx-auto max-w-3xl text-center">
@@ -95,25 +86,6 @@ export function Hero() {
           </motion.ul>
         </div>
 
-        <motion.div
-          style={{ y, scale }}
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
-          className="relative mx-auto mt-16 max-w-5xl"
-        >
-          <div className="absolute -inset-x-10 -top-6 bottom-10 -z-10 rounded-[3rem] bg-brand/10 blur-3xl" />
-          <div className="overflow-hidden rounded-3xl border border-border bg-card shadow-lift">
-            <img
-              src={heroMockup}
-              alt="Mockup de site responsivo desenvolvido pela agência, exibido em notebook e celular"
-              width={1408}
-              height={1104}
-              fetchPriority="high"
-              className="h-full w-full object-cover"
-            />
-          </div>
-        </motion.div>
       </div>
     </div>
   );
