@@ -42,7 +42,6 @@ import restaurante from "@/assets/project-restaurante.jpg";
 
 export const heroBadges = [
   "Sites rápidos",
-  "SEO",
   "Responsivo",
   "Integrações",
   "Suporte",
@@ -122,11 +121,6 @@ export const services = [
     title: "Chatbots com IA",
     text: "Atendimento 24/7 que qualifica leads e responde dúvidas com precisão.",
   },
-  {
-    icon: LineChart,
-    title: "SEO",
-    text: "Otimização técnica e de conteúdo para aparecer nas primeiras posições.",
-  },
 ] as const;
 
 export const processSteps = [
@@ -134,7 +128,7 @@ export const processSteps = [
   { title: "Planejamento", text: "Arquitetura de páginas, conteúdo e estratégia de conversão." },
   { title: "Design", text: "Protótipo navegável com a identidade visual da sua marca." },
   { title: "Desenvolvimento", text: "Código limpo, rápido e responsivo em todos os dispositivos." },
-  { title: "Testes", text: "Performance, SEO, formulários e compatibilidade validados." },
+  { title: "Testes", text: "Performance, formulários e compatibilidade validados." },
   { title: "Publicação", text: "Deploy, domínio, SSL e monitoramento configurados." },
   { title: "Suporte", text: "Acompanhamento contínuo, ajustes e evolução do site." },
 ] as const;
@@ -170,7 +164,7 @@ export const projects = [
     name: "Moretti Advogados",
     description:
       "Site institucional com áreas de atuação, blog jurídico e captação qualificada de casos.",
-    tech: ["React", "TypeScript", "SEO"],
+    tech: ["React", "TypeScript", "Node.js"],
   },
   {
     image: petshop,
@@ -218,7 +212,7 @@ export const plans = [
       "Página única de alta conversão",
       "Design exclusivo e responsivo",
       "Integração com WhatsApp",
-      "SEO básico e Google Analytics",
+      "Google Analytics configurado",
       "Publicação e domínio configurados",
     ],
   },
@@ -231,7 +225,7 @@ export const plans = [
     features: [
       "Até 6 páginas sob medida",
       "Blog e área de conteúdo",
-      "SEO avançado e performance otimizada",
+      "Performance otimizada",
       "Formulários e integrações",
       "Hospedagem, SSL e suporte 60 dias",
     ],
