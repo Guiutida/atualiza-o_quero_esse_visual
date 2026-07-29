@@ -16,7 +16,6 @@ import {
   Globe,
   Layers,
   LayoutTemplate,
-  LineChart,
   Lock,
   MessageCircle,
   MonitorSmartphone,
