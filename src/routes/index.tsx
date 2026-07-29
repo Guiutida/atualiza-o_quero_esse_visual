@@ -9,6 +9,7 @@ import { Faq } from "@/components/sections/faq";
 import { FinalCta } from "@/components/sections/final-cta";
 import { Hero } from "@/components/sections/hero";
 import { Plans } from "@/components/sections/plans";
+import { Partners } from "@/components/sections/partners";
 import { Portfolio } from "@/components/sections/portfolio";
 import { Process } from "@/components/sections/process";
 import { Services } from "@/components/sections/services";
@@ -74,6 +75,7 @@ function Index() {
         <Services />
         <Process />
         <Portfolio />
+        <Partners />
         <Technologies />
         <Plans />
         <Faq />
