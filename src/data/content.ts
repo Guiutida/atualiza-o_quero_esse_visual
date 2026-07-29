@@ -32,12 +32,12 @@ import {
   Zap,
 } from "lucide-react";
 
-import academia from "@/assets/project-academia.jpg";
-import advogado from "@/assets/project-advogado.jpg";
-import autoescola from "@/assets/project-autoescola.jpg";
-import clinica from "@/assets/project-clinica.jpg";
-import petshop from "@/assets/project-petshop.jpg";
-import restaurante from "@/assets/project-restaurante.jpg";
+import agromundi from "@/assets/project-agromundi.jpg";
+import autoWhats1 from "@/assets/project-auto-whatsapp-1.jpg";
+import autoWhats2 from "@/assets/project-auto-whatsapp-2.jpg";
+import conecta from "@/assets/project-conecta.jpg";
+import petetop from "@/assets/project-petetop.jpg";
+import sinconvinha from "@/assets/project-sinconvinha.jpg";
 
 export const heroBadges = [
   "Sites rápidos",
@@ -159,52 +159,58 @@ export const processSteps = [
 
 export const projects = [
   {
-    image: academia,
-    category: "Academia",
-    name: "Iron Pulse Fitness",
+    image: agromundi,
+    category: "Sistema Web",
+    name: "Agromundi",
     description:
-      "Site com planos, agendamento de aula experimental e integração direta com o WhatsApp da recepção.",
-    tech: ["Next.js", "TypeScript", "Tailwind"],
-  },
-  {
-    image: clinica,
-    category: "Clínica",
-    name: "Clínica Vitalis",
-    description:
-      "Portal de especialidades médicas com agendamento online e área de convênios.",
+      "Sistema de gestão para o agronegócio com painel de indicadores em tempo real, controle de estoque, gestão de fazendas e integração com fornecedores.",
     tech: ["React", "Node.js", "PostgreSQL"],
+    url: "",
   },
   {
-    image: restaurante,
-    category: "Restaurante",
-    name: "Cucina Rossi",
+    image: conecta,
+    category: "Plataforma",
+    name: "Conecta",
     description:
-      "Cardápio digital, reservas de mesa e pedidos por WhatsApp em uma experiência mobile-first.",
-    tech: ["Next.js", "Tailwind", "Sanity"],
+      "Plataforma de gestão rural com cadastros, relatórios e acompanhamento de operações no campo.",
+    tech: ["React", "TypeScript", "PostgreSQL"],
+    url: "https://www.ruralgestor.com/",
   },
   {
-    image: advogado,
-    category: "Advocacia",
-    name: "Moretti Advogados",
+    image: sinconvinha,
+    category: "Site",
+    name: "Sinconvinha",
     description:
-      "Site institucional com áreas de atuação, blog jurídico e captação qualificada de casos.",
-    tech: ["React", "TypeScript", "Node.js"],
+      "Projeto em breve — detalhes e prévia serão adicionados nesta vitrine.",
+    tech: ["React", "Tailwind"],
+    url: "",
   },
   {
-    image: petshop,
-    category: "Pet Shop",
-    name: "Patas & Cia",
+    image: petetop,
+    category: "Landing Page",
+    name: "Pet é Top",
     description:
-      "Loja virtual com catálogo de produtos, agendamento de banho e tosa e cupons.",
-    tech: ["Next.js", "Stripe", "PostgreSQL"],
+      "Landing page / vitrine virtual com destaque para produtos e serviços e contato direto pelo WhatsApp.",
+    tech: ["React", "Tailwind", "WhatsApp"],
+    url: "",
   },
   {
-    image: autoescola,
-    category: "Auto Escola",
-    name: "Auto Escola Rota Certa",
+    image: autoWhats1,
+    category: "Automação",
+    name: "Vitta Odonto",
     description:
-      "Matrícula online, simulado de provas e painel administrativo para as turmas.",
-    tech: ["React", "Python", "Flask"],
+      "Atendimento automatizado no WhatsApp com IA: responde dúvidas, qualifica pacientes e agenda consultas 24/7.",
+    tech: ["IA", "WhatsApp API", "n8n"],
+    url: "",
+  },
+  {
+    image: autoWhats2,
+    category: "Automação",
+    name: "Nova Imóveis",
+    description:
+      "Agente de IA no WhatsApp que capta leads, envia imóveis compatíveis e registra tudo no CRM automaticamente.",
+    tech: ["IA", "WhatsApp API", "CRM"],
+    url: "",
   },
 ] as const;
 
