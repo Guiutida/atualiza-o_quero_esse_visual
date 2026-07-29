@@ -47,7 +47,10 @@ export function Portfolio() {
                   ))}
                 </ul>
                 <a
-                  href={whatsappLink(`Olá! Vi o projeto ${project.name} e quero algo parecido.`)}
+                  href={
+                    project.url ||
+                    whatsappLink(`Olá! Vi o projeto ${project.name} e quero algo parecido.`)
+                  }
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-foreground transition-colors group-hover:text-brand"
