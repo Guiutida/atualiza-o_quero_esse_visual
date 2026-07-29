@@ -1,6 +1,7 @@
 /** Rodapé com logo, menu, redes sociais, cidade e direitos autorais. */
 import { Github, Instagram, Linkedin, Mail, MessageCircle } from "lucide-react";
 
+import logo from "@/assets/tecmash-logo.png.asset.json";
 import { site, whatsappLink } from "@/config/site";
 
 const menu = [
@@ -27,9 +28,13 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
             <div className="flex items-center gap-2.5">
-              <span className="grid size-9 place-items-center rounded-xl bg-foreground text-sm font-bold text-background">
-                {site.name.charAt(0)}
-              </span>
+              <img
+                src={logo.url}
+                alt={`Logo ${site.name}`}
+                width={36}
+                height={36}
+                className="size-9 object-contain"
+              />
               <span className="text-base font-semibold tracking-tight">{site.name}</span>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">

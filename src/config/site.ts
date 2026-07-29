@@ -3,13 +3,13 @@
  * Altere aqui o nome, contatos e redes sociais — todo o site usa estes valores.
  */
 export const site = {
-  name: "JG Studio",
-  legalName: "JG Studio Desenvolvimento Web",
+  name: "TecMash",
+  legalName: "TecMash Desenvolvimento Web",
   tagline: "Sites que fazem sua empresa vender mais.",
   description:
     "Desenvolvemos sites rápidos, modernos e preparados para transformar visitantes em clientes.",
   city: "São Paulo, SP — Brasil",
-  email: "contato@jgstudio.com.br",
+  email: "contato@tecmash.com.br",
   /** Número no formato internacional, apenas dígitos (usado no link do WhatsApp) */
   whatsappNumber: "5511999999999",
   whatsappLabel: "(11) 99999-9999",
