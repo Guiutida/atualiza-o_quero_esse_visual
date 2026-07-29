@@ -43,7 +43,32 @@ export const heroBadges = [
   "Sites rápidos",
   "Responsivo",
   "Integrações",
+  "Automações",
   "Suporte",
+] as const;
+
+export const partners = [
+  {
+    company: "Agromundi",
+    project: "Sistema de Gestão Agro",
+    initials: "AG",
+    quote:
+      "Desenvolvemos um sistema web de gestão para o nosso negócio do agronegócio que transformou totalmente a operação. A equipe entregou um painel de controle com indicadores em tempo real, controle de estoque, gestão de fazendas e integração com nossos fornecedores. Depois da implantação, ganhamos eficiência operacional, melhor rastreabilidade e tomada de decisão baseada em dados. Recomendo para qualquer empresa do setor.",
+  },
+  {
+    company: "Associação Amigos do Bem",
+    project: "Automação de Cadastro",
+    initials: "AB",
+    quote:
+      "Implementaram uma automação completa para coleta de cadastro de participantes em nossos eventos sociais. Antes, o processo era manual e levava dias; agora, com o formulário automatizado e integração com nossa base, os participantes se inscrevem em minutos e os dados chegam consolidados ao nosso time. Isso aumentou a taxa de confirmação e reduziu o esforço da equipe de organização.",
+  },
+  {
+    company: "Distribuidora Sol",
+    project: "Gestão com Dashboard",
+    initials: "DS",
+    quote:
+      "Recebemos um software web de gestão com dashboard completo que nos dá visibilidade sobre vendas, clientes e performance dos times. O dashboard é claro, configurável e nos permite criar relatórios rápidos para diretoria. A adoção da ferramenta foi tranquila e trouxe ganhos imediatos na governança e no acompanhamento de metas.",
+  },
 ] as const;
 
 export const credibility = [
