@@ -32,9 +32,9 @@ type Errors = Partial<Record<keyof z.infer<typeof contactSchema>, string>>;
 const channels = [
   { label: "WhatsApp", value: site.whatsappLabel, href: whatsappLink(), icon: MessageCircle },
   { label: "E-mail", value: site.email, href: `mailto:${site.email}`, icon: Mail },
-  { label: "Instagram", value: "@jgstudio", href: site.social.instagram, icon: Instagram },
-  { label: "GitHub", value: "/jgstudio", href: site.social.github, icon: Github },
-  { label: "LinkedIn", value: "/jgstudio", href: site.social.linkedin, icon: Linkedin },
+  { label: "Instagram", value: "@tecmash", href: site.social.instagram, icon: Instagram },
+  { label: "GitHub", value: "/tecmash", href: site.social.github, icon: Github },
+  { label: "LinkedIn", value: "/tecmash", href: site.social.linkedin, icon: Linkedin },
 ];
 
 const fields = [
