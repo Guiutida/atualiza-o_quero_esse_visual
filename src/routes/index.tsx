@@ -18,7 +18,7 @@ import { faq } from "@/data/content";
 
 const title = `${site.name} — Criação de Sites Profissionais que Vendem`;
 const description =
-  "Agência de desenvolvimento web: sites rápidos, modernos e otimizados para SEO que transformam visitantes em clientes. Solicite seu orçamento.";
+  "Agência de desenvolvimento web: sites rápidos, modernos e responsivos que transformam visitantes em clientes. Solicite seu orçamento.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
