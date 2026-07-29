@@ -37,8 +37,8 @@ export function Navbar() {
           : "border-b border-transparent",
       )}
     >
-      <div className="mx-auto grid w-full max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-4 sm:px-8">
-        <a href="#top" className="flex min-w-0 items-center gap-2.5">
+      <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-4 sm:px-8">
+        <a href="#top" className="flex min-w-0 shrink-0 items-center gap-2.5 lg:flex-1">
           <img
             src={logo.url}
             alt={`Logo ${site.name}`}
@@ -49,7 +49,7 @@ export function Navbar() {
           <span className="truncate text-base font-semibold tracking-tight">{site.name}</span>
         </a>
 
-        <nav className="hidden items-center gap-1 lg:flex">
+        <nav className="hidden items-center justify-center gap-1 lg:flex">
           {navItems.map((item) => (
             <a
               key={item.href}
@@ -59,25 +59,29 @@ export function Navbar() {
               {item.label}
             </a>
           ))}
+        </nav>
+
+        <div className="hidden justify-end lg:flex lg:flex-1">
           <ActionLink
             href={whatsappLink()}
             target="_blank"
             rel="noopener noreferrer"
             size="sm"
-            className="ml-2"
           >
             Solicitar orçamento
           </ActionLink>
-        </nav>
+        </div>
 
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
           aria-label={open ? "Fechar menu" : "Abrir menu"}
-          className="grid size-10 place-items-center rounded-xl border border-border bg-card lg:hidden"
+          className="grid size-10 shrink-0 place-items-center rounded-xl border border-border bg-card lg:hidden"
         >
           {open ? <X className="size-5" /> : <Menu className="size-5" />}
         </button>
+      </div>
+
       </div>
 
       <AnimatePresence>
