@@ -63,12 +63,12 @@ export function Navbar() {
 
         <div className="hidden justify-end lg:flex lg:flex-1">
           <ActionLink
-            href={whatsappLink()}
+            href={site.calendly}
             target="_blank"
             rel="noopener noreferrer"
             size="sm"
           >
-            Solicitar orçamento
+            Solicitar agendamento
           </ActionLink>
         </div>
 
@@ -103,12 +103,12 @@ export function Navbar() {
                 </a>
               ))}
               <ActionLink
-                href={whatsappLink()}
+                href={site.calendly}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-2"
               >
-                Solicitar orçamento
+                Solicitar agendamento
               </ActionLink>
             </div>
           </motion.nav>

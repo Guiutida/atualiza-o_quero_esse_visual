@@ -19,7 +19,7 @@ export function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3.5 py-1.5 text-xs font-medium text-muted-foreground shadow-soft"
           >
             <span className="size-1.5 rounded-full bg-brand" />
-            {site.name} · Desenvolvimento web sob medida
+            {site.name} · Sites, Automações & Agentes de IA
           </motion.div>
 
           <motion.h1
@@ -28,8 +28,8 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}
             className="mt-6 text-4xl font-semibold tracking-tight text-balance sm:text-6xl lg:text-7xl"
           >
-            Sites que fazem sua empresa{" "}
-            <span className="text-brand">vender mais.</span>
+            Sites, Automações & IA que{" "}
+            <span className="text-brand">escalam seu negócio.</span>
           </motion.h1>
 
           <motion.p
@@ -38,8 +38,7 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
             className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg"
           >
-            Desenvolvemos sites rápidos, modernos e preparados para transformar visitantes em
-            clientes.
+            Criamos sites de alta conversão, sistemas web e automações inteligentes com IA para multiplicar suas vendas e economizar horas de trabalho.
           </motion.p>
 
           <motion.div
@@ -49,13 +48,13 @@ export function Hero() {
             className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row"
           >
             <ActionLink
-              href={whatsappLink()}
+              href={site.calendly}
               target="_blank"
               rel="noopener noreferrer"
               size="lg"
               className="w-full sm:w-auto"
             >
-              Solicitar orçamento
+              Solicitar agendamento
               <ArrowRight className="size-4" />
             </ActionLink>
             <ActionLink

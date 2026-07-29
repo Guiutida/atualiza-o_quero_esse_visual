@@ -40,11 +40,11 @@ import petetop from "@/assets/project-petetop.jpg";
 import sinconvinha from "@/assets/project-sinconvinha.jpg";
 
 export const heroBadges = [
-  "Sites rápidos",
-  "Responsivo",
-  "Integrações",
-  "Automações",
-  "Suporte",
+  "Sites de Alta Conversão",
+  "Automações de Processos",
+  "Agentes de IA no WhatsApp",
+  "Sistemas Web Sob Medida",
+  "Integrações via API",
 ] as const;
 
 export const partners = [
@@ -279,45 +279,45 @@ export const technologies = [
 
 export const plans = [
   {
-    name: "Landing Page",
-    price: "A partir de R$ 1.490",
-    highlight: false,
-    icon: Zap,
-    description: "Ideal para campanhas, lançamentos e captação de leads.",
-    features: [
-      "Página única de alta conversão",
-      "Design exclusivo e responsivo",
-      "Integração com WhatsApp",
-      "Google Analytics configurado",
-      "Publicação e domínio configurados",
-    ],
-  },
-  {
-    name: "Site Institucional",
-    price: "A partir de R$ 2.990",
-    highlight: true,
-    icon: Sparkles,
-    description: "A escolha da maioria das empresas que querem autoridade online.",
-    features: [
-      "Até 6 páginas sob medida",
-      "Blog e área de conteúdo",
-      "Performance otimizada",
-      "Formulários e integrações",
-      "Hospedagem, SSL e suporte 60 dias",
-    ],
-  },
-  {
-    name: "Sistema Personalizado",
+    name: "Site / Landing Page",
     price: "Sob orçamento",
     highlight: false,
-    icon: Smartphone,
-    description: "Para operações que precisam de software feito sob medida.",
+    icon: Zap,
+    description: "Presença digital de alta conversão para atrair e converter clientes.",
     features: [
-      "Levantamento completo de requisitos",
-      "Painéis, login e permissões",
-      "Automações e integrações via API",
-      "Banco de dados dedicado",
-      "Evolução contínua do produto",
+      "Design exclusivo e responsivo",
+      "Otimizado para velocidade e Google (SEO)",
+      "Formulários com envio automático",
+      "Google Analytics e métricas",
+      "Publicação, SSL e suporte",
+    ],
+  },
+  {
+    name: "Automação & Agentes de IA",
+    price: "Sob orçamento",
+    highlight: true,
+    icon: Bot,
+    description: "Atendimento inteligente no WhatsApp e automação de processos internos.",
+    features: [
+      "Atendimento automático 24/7 no WhatsApp",
+      "Agente de IA treinado para sua empresa",
+      "Qualificação de leads e agendamento automático",
+      "Integração com CRM, planilhas e sistemas",
+      "Redução de custos operacionais",
+    ],
+  },
+  {
+    name: "Sistemas Web Sob Medida",
+    price: "Sob orçamento",
+    highlight: false,
+    icon: Workflow,
+    description: "Plataformas, painéis e softwares customizados para sua operação.",
+    features: [
+      "Arquitetura de software sob medida",
+      "Dashboards e indicadores em tempo real",
+      "Integrações via API e banco dedicado",
+      "Painéis com gestão de permissões",
+      "Suporte e evolução contínua",
     ],
   },
 ] as const;

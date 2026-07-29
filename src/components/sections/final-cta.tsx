@@ -14,20 +14,19 @@ export function FinalCta() {
           <div className="grid items-center gap-0 lg:grid-cols-2">
             <div className="p-8 sm:p-12 lg:p-14">
               <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
-                Vamos criar o site da sua empresa?
+                Pronto para acelerar seu negócio com Sites & Automações?
               </h2>
               <p className="mt-4 max-w-md text-base leading-relaxed text-muted-foreground">
-                Conte o seu objetivo e devolvemos uma proposta clara, com prazo e escopo definidos —
-                sem compromisso.
+                Agende uma reunião rápida e veja como podemos criar seu site, integrar seus sistemas e automatizar seu atendimento com Inteligência Artificial.
               </p>
               <ActionLink
-                href={whatsappLink()}
+                href={site.calendly}
                 target="_blank"
                 rel="noopener noreferrer"
                 size="lg"
                 className="mt-8"
               >
-                Solicitar orçamento
+                Solicitar agendamento
                 <ArrowRight className="size-4" />
               </ActionLink>
             </div>

@@ -33,8 +33,8 @@ const channels = [
   { label: "WhatsApp", value: site.whatsappLabel, href: whatsappLink(), icon: MessageCircle },
   { label: "E-mail", value: site.email, href: `mailto:${site.email}`, icon: Mail },
   { label: "Instagram", value: "@tecmash", href: site.social.instagram, icon: Instagram },
-  { label: "GitHub", value: "/tecmash", href: site.social.github, icon: Github },
-  { label: "LinkedIn", value: "/tecmash", href: site.social.linkedin, icon: Linkedin },
+  { label: "GitHub", value: "/rodrigomj87", href: site.social.github, icon: Github },
+  { label: "LinkedIn", value: "rodrigomj87", href: site.social.linkedin, icon: Linkedin },
 ];
 
 const fields = [
