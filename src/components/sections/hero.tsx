@@ -95,25 +95,6 @@ export function Hero() {
           </motion.ul>
         </div>
 
-        <motion.div
-          style={{ y, scale }}
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
-          className="relative mx-auto mt-16 max-w-5xl"
-        >
-          <div className="absolute -inset-x-10 -top-6 bottom-10 -z-10 rounded-[3rem] bg-brand/10 blur-3xl" />
-          <div className="overflow-hidden rounded-3xl border border-border bg-card shadow-lift">
-            <img
-              src={heroMockup}
-              alt="Mockup de site responsivo desenvolvido pela agência, exibido em notebook e celular"
-              width={1408}
-              height={1104}
-              fetchPriority="high"
-              className="h-full w-full object-cover"
-            />
-          </div>
-        </motion.div>
       </div>
     </div>
   );
